@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ApexHUD</string>
+    <string name="nav_listener_label">ApexHUD Navigation Mirror</string>
+    <string name="unit_kmh">KM/H</string>
+    <string name="unit_mph">MPH</string>
+    <string name="gps_locked">GPS LOCK</string>
+    <string name="gps_searching">SEARCHING GPS</string>
+    <string name="gps_permission_needed">GPS ACCESS REQUIRED</string>
+    <string name="gps_disabled">GPS TURNED OFF</string>
+    <string name="set_destination">Set Destination</string>
+    <string name="end_route">End Route</string>
+    <string name="all_apps">All Apps</string>
+    <string name="settings_title">HUD Settings</string>
+    <string name="reset_trip">Reset Trip</string>
+    <string name="mirror_hud">Mirror HUD</string>
+    <string name="default_launcher_prompt">Set as Default Launcher</string>
+</resources>

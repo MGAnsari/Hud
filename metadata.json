@@ -1,0 +1,6 @@
+{
+  "name": "ApexHUD",
+  "description": "Lightweight animated Car HUD default launcher with real-time GPS speedometer and turn-by-turn navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
